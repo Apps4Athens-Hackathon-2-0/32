@@ -1,0 +1,46 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Python
+backend/venv/
+backend/__pycache__/
+backend/*.pyc
+backend/data/
+*.pyc
+__pycache__/
+.python-version
+
+# ML Models (exclude large model files, keep configs)
+backend/ml_models/**/*.safetensors
+backend/ml_models/**/*.bin
+backend/ml_models/**/*.onnx
+backend/ml_models/**/model-*.safetensors
+backend/ml_models/**/model.safetensors.index.json
+!backend/ml_models/**/config.json
+!backend/ml_models/**/tokenizer*.json
+!backend/ml_models/**/vocab.json
+!backend/ml_models/**/merges.txt
+!backend/ml_models/**/README.md
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
